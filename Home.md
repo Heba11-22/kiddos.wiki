@@ -1,6 +1,6 @@
 Welcome to the kiddos wiki!
 
-kiddos is a website for users to explore children clothing and buying them.
+kiddos is a website for users to explore children clothes and buy them.
 
 
 ## [Feature List](./Feature-List)
